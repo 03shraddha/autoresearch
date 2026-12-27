@@ -2,6 +2,10 @@
 
 This is karpathy's [autoresearch](https://github.com/karpathy/autoresearch) loop applied to my personal website. In each experiment, Claude makes one targeted change to the HTML or CSS, measures whether the page loads faster using a score, and keeps the change only if the score actually improves. If it does not help, it reverts the change and tries something else.
 
+![Setup script measures the website's baseline load score of 389.9](docs/demo.gif)
+
+*The setup step, which measures the starting score. The improvement loop is not shown.*
+
 <img width="2778" height="1484" alt="image" src="https://github.com/user-attachments/assets/9b8ab28c-f9a9-4816-95ea-de121e8b45c8" />
 
 The original loop minimises `val_bpb` (language model perplexity) by having Claude rewrite model code, one experiment at a time. This version minimises `load_score` (a proxy for page load time) by having Claude rewrite HTML, CSS, and JS.
